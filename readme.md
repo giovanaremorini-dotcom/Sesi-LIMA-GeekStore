@@ -136,7 +136,3 @@ GeekStore/
 ```
 
 ---
-
-Projeto acadêmico desenvolvido para a atividade final do curso de **Desenvolvimento de Sistemas — SENAI**.
-
-**GeekStore** 🛒
