@@ -32,7 +32,7 @@ A aplicação possui integração com um banco de dados relacional, permitindo r
 Representação visual da estrutura e organização das páginas do sistema.
 
 ### Página inicial e painel administrativo
-![Wireframe](Wireframe/WireFrame.png)
+![Wireframes da GeekStore](frontend/img/Wireframe.png)
 
 ## 🗄️ Banco de dados
 
