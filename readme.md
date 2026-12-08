@@ -1,6 +1,6 @@
 # 🛒 GeekStore
 
-### Atividade Final — Desenvolvimento de Sistemas | SENAI
+### Atividade — Desenvolvimento de Sistemas | SENAI
 
 ---
 
