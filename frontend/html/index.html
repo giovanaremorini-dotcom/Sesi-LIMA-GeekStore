@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeekStore - Loja de Produtos Geek</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GeekStore</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#como-comprar">Como Comprar</a></li>
+                <li><a href="admin.html">Painel Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>O Universo Geek ao seu Alcance!</h1>
+            <p>Encontre action figures, colecionáveis, vestuário e acessórios exclusivos dos seus jogos, animes e filmes favoritos. Qualidade garantida para verdadeiros fãs.</p>
+            <a href="#produtos" class="btn-produtos">Ver Produtos</a>
+        </div>
+        <div class="hero-banner">
+            <img src="../img/banner.png" alt="Banner GeekStore">
+        </div>
+    </section>
+
+    <section class="categorias-section">
+        <h2>Categorias em Destaque</h2>
+        <div class="categorias-container">
+            <div class="categoria-card">Action Figures</div>
+            <div class="categoria-card">Vestuário Geek</div>
+            <div class="categoria-card">Colecionáveis</div>
+            <div class="categoria-card">Acessórios & Games</div>
+        </div>
+    </section>
+
+    <section id="produtos" class="produtos-section">
+        <h2>Nossos Produtos</h2>
+        <p id="mensagemVazia">Carregando produtos...</p>
+        <div id="produtos-container" class="produtos-grid">
+        </div>
+    </section>
+
+    <section id="como-comprar" class="como-comprar">
+        <h2>Como Fazer uma Compra</h2>
+        <div class="passos-container">
+            <div class="passo">
+                <h3>1. Escolha</h3>
+                <p>Navegue pelo catálogo e escolha seus produtos favoritos do universo geek.</p>
+            </div>
+            <div class="passo">
+                <h3>2. Solicite</h3>
+                <p>Entre em contato ou finalize o pedido diretamente pelo nosso sistema.</p>
+            </div>
+            <div class="passo">
+                <h3>3. Receba</h3>
+                <p>Receba seu pedido com segurança diretamente no conforto da sua casa.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <img src="../img/logo.png" alt="Logo GeekStore" class="footer-logo">
+            <h3>GeekStore</h3>
+            <p>Sua loja especializada no universo geek.</p>
+        </div>
+    </footer>
+    <script src="../../backend/js/script.js"></script>
+</body>
+</html>

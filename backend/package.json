@@ -1,0 +1,20 @@
+{
+  "name": "geekstore-backend",
+  "version": "1.0.0",
+  "description": "API da GeekStore com Node.js, Express e MySQL2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  },
+  "devDependencies": {},
+  "keywords": [],
+  "author": "giovanaremorini-dotcom",
+  "license": "ISC",
+  "type": "commonjs"
+}
