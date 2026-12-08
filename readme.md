@@ -1,136 +1,142 @@
+# 🛒 GeekStore
 
-# GeekStore
+### Atividade Final — Desenvolvimento de Sistemas | SENAI
 
-## 1. Sobre o projeto
+---
 
-A GeekStore é uma aplicação web desenvolvida como atividade final do curso Técnico em Desenvolvimento de Sistemas, na unidade curricular Linguagem de Marcação (LIMA).
+## 📌 Contextualização
 
-O projeto simula uma loja virtual de produtos do universo geek, permitindo a visualização de produtos e o gerenciamento de seu catálogo por meio de um painel administrativo.
+A **GeekStore** é uma loja virtual desenvolvida para a apresentação e o gerenciamento de produtos do universo geek.
 
-## 2. Funcionalidades
+O sistema permite que os usuários visualizem um catálogo de produtos na página inicial, enquanto o administrador pode realizar o gerenciamento dos itens por meio de um painel administrativo.
 
-### Página inicial
-- Apresentação da loja.
-- Navegação entre as seções.
-- Exibição de categorias.
-- Listagem dinâmica de produtos cadastrados.
-- Identificação de produtos em destaque.
-- Exibição de preços e estoque.
+A aplicação possui integração com um banco de dados relacional, permitindo realizar operações de cadastro, consulta, edição e exclusão de produtos (CRUD).
 
-### Painel administrativo
-- Listagem de produtos.
-- Pesquisa por nome.
+## ⚙️ Funcionalidades
+
+### 🏠 Página inicial
+- Exibição dos produtos cadastrados no banco de dados.
+- Apresentação das informações e imagens dos produtos.
+- Identificação dos produtos em destaque.
+
+### 🔧 Painel administrativo
 - Cadastro de novos produtos.
-- Edição de produtos existentes.
-- Exclusão de produtos com confirmação.
-- Validação dos campos do formulário.
+- Consulta e visualização dos produtos cadastrados.
+- Pesquisa de produtos pelo nome.
+- Edição das informações dos produtos.
+- Exclusão de produtos cadastrados.
+- Identificação de produtos em destaque.
 
-## 3. Tecnologias utilizadas
+## 🎨 Wireframes
 
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
+Representação visual da estrutura e organização das páginas do sistema.
 
-### Backend
-- Node.js
-- Express
-- Cors
-- MySQL2
-- Dotenv
+### Página inicial e painel administrativo
+![WireFrame](../WireframeGeek.png)
 
-### Banco de dados
-- MySQL
+## 🗄️ Banco de dados
 
-## 4. Estrutura do projeto
+O projeto utiliza o **MySQL** para armazenar as informações dos produtos.
 
-```text
-GeekStore/
-├── frontend/
-│   ├── css/
-│   │   ├── style.css
-│   │   └── admin.css
-│   ├── js/
-│   │   ├── script.js
-│   │   └── admin.js
-│   ├── img/
-│   ├── index.html
-│   └── admin.html
-│
-├── backend/
-│   ├── .env
-│   ├── package.json
-│   ├── package-lock.json
-│   ├── schema.sql
-│   └── server.js
-│
-├── documentacao/
-├── .gitignore
-└── README.md
-```
+O banco de dados utilizado é `db_geekstore`, contendo a tabela `produtos`, responsável por armazenar os dados cadastrados na aplicação.
 
-## 5. Configuração do banco de dados
+Principais informações armazenadas:
 
-1. Abra o MySQL Workbench.
-2. Execute o arquivo `backend/schema.sql`.
-3. O script criará o banco `db_geekstore`, a tabela `produtos` e os registros iniciais.
+- ID do produto;
+- Nome;
+- Categoria;
+- Descrição;
+- Marca;
+- Preço;
+- Quantidade em estoque;
+- URL da imagem;
+- Data de lançamento;
+- Condição do produto;
+- Identificação de destaque;
+- Data de cadastro.
 
-## 6. Configuração do backend
+O script de criação do banco de dados e da tabela está disponível no arquivo `backend/schema.sql`.
 
-Abra o terminal na pasta `backend` e instale as dependências:
+## 💻 Como testar
+
+**1. Banco de dados**
+
+Abra o MySQL Workbench, execute o arquivo `backend/schema.sql` e verifique se o banco de dados `db_geekstore` foi criado corretamente.
+
+**2. Configuração do backend**
+
+Verifique as informações de conexão com o MySQL no arquivo `backend/server.js`, ajustando usuário e senha conforme a configuração do seu banco de dados.
+
+**3. Instalação das dependências**
+
+No terminal do VS Code, acesse a pasta `backend` e execute:
 
 ```bash
 npm install
 ```
 
-Crie o arquivo `.env` na pasta `backend`, utilizando os seguintes parâmetros:
+**4. Inicialização do servidor**
 
-```env
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=sua_senha_mysql
-DB_NAME=db_geekstore
-DB_PORT=3306
-```
-
-Substitua `sua_senha_mysql` pela senha configurada no MySQL.
-
-Para iniciar o servidor:
+Ainda na pasta `backend`, execute:
 
 ```bash
 npm run dev
 ```
 
-O backend será executado em:
+**5. Acesso à aplicação**
+
+Abra o arquivo `frontend/html/index.html` para visualizar a loja e o arquivo `frontend/html/admin.html` para acessar o painel administrativo.
+
+**6. Testes**
+
+No painel administrativo, experimente cadastrar, pesquisar, editar e excluir produtos. Verifique também se as alterações permanecem salvas após atualizar a página.
+
+## 🛠️ Tecnologias utilizadas
+
+| Tecnologia | Utilização |
+|---|---|
+| HTML5 | Estrutura das páginas |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Funcionalidades e interatividade |
+| Node.js | Ambiente de execução do backend |
+| Express | Criação das rotas da aplicação |
+| MySQL | Banco de dados relacional |
+| MySQL2 | Integração com o banco de dados |
+| Cors | Comunicação entre frontend e backend |
+
+## 📁 Estrutura do projeto
 
 ```text
-http://localhost:3000
+GeekStore/
+│
+├── frontend/
+│   ├── css/
+│   │   ├── admin.css
+│   │   └── style.css
+│   │
+│   ├── html/
+│   │   ├── admin.html
+│   │   └── index.html
+│   │
+│   ├── img/
+│   │   ├── logo.png
+│   │   └── banner.png
+│   │
+│   └── js/
+│       └── admin.js
+│
+└── backend/
+    ├── js/
+    │   └── script.js
+    │
+    ├── server.js
+    ├── schema.sql
+    ├── package.json
+    └── package-lock.json
 ```
 
-## 7. Rotas da API
+---
 
-| Método | Rota | Função |
-|---|---|---|
-| GET | /listar | Listar produtos |
-| POST | /cadastrar | Cadastrar produto |
-| PUT | /atualizar/:id | Atualizar produto |
-| DELETE | /deletar/:id | Excluir produto |
+Projeto acadêmico desenvolvido para a atividade final do curso de **Desenvolvimento de Sistemas — SENAI**.
 
-## 8. Executar o frontend
-
-Com o backend em funcionamento:
-
-1. Abra a pasta `frontend` no VS Code.
-2. Abra o arquivo `index.html` utilizando o Live Server.
-3. Para acessar o painel administrativo, utilize o link disponível no menu da página inicial.
-
-## 9. Banco de dados
-
-O banco de dados utilizado é o `db_geekstore`, contendo a tabela `produtos`.
-
-Os registros são armazenados no MySQL, permitindo que as alterações realizadas no painel administrativo permaneçam salvas.
-
-## 10. Autoria
-
-Projeto desenvolvido como atividade acadêmica do curso Técnico em Desenvolvimento de Sistemas.
-# Sesi-LIMA-GeekStore
+**GeekStore** 🛒
